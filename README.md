@@ -30,34 +30,6 @@
 - [MSALT](https://github.com/LiDAR-Motion-Segmentation/MSALT) - Multi Sensor Annotation Labelling Tool for annotating images and 3D pointclouds side by side with automation for improved efficiency and accuracy using AI automations.
 - [Baselines-Track](https://github.com/LiDAR-Motion-Segmentation/baseline-scripts) - 3D pointcloud automatic annotation pipeline like a dataengine for tracking moving and static people in a dynamic scene.
 - Published my first research paper on assistive robotics at IEEE INDICON 24 conference [(link)](https://ieeexplore.ieee.org/abstract/document/10958301/).
-  
-<!-- </div> -->
-<!--
-| **GitHub Activity Graph** | **GitHub Stats** |
-|---|---|
-| ![activity-graph](https://github-readme-activity-graph.vercel.app/graph?username=s0um0r0y&theme=tokyo-night&bg_color=00000000&hide_border=true&text_color=C4DBE0&title_color=34E6F2&icon_color=34E6F2) | ![stats](https://github-readme-stats.vercel.app/api?username=s0um0r0y&show_icons=true&theme=tokyonight&bg_color=00000000&hide_border=true&text_color=C4DBE0&title_color=34E6F2&icon_color=34E6F2) |
-| **Top Languages** | **Current Streak** |
-|---|---|
-| ![top-languages](https://github-readme-stats.vercel.app/api/top-langs/?username=s0um0r0y&theme=tokyonight&layout=compact&bg_color=00000000&hide_border=true&text_color=C4DBE0&title_color=34E6F2&icon_color=34E6F2) | ![streak](https://github-readme-streak-stats.herokuapp.com?user=s0um0r0y&theme=tokyonight&hide_border=true&background=00000000&stroke=34E6F2&ring=34E6F2&fire=34E6F2&currStreakLabel=C4DBE0&sideNums=C4DBE0&currStreakNum=34E6F2&dates=C4DBE0&sideLabels=C4DBE0) |
--->
-
-<!-- <p align="left">
-<a href="https://git.io/streak-stats">
-	<img src="https://github-readme-streak-stats-tau-lake-96.vercel.app?user=s0um0r0y&theme=tokyonight&date_format=j%2Fn%5B%2FY%5D" alt="GitHub Streak" />
-</a> -->
-
-<!-- <table> -->
-  <!-- <tr>
-    <td colspan = "2"><img width=100% src="https://github-profile-trophy.vercel.app/?username=saivishwak&hide_border=true&count_private=true&column=-1&theme=nord&no-frame=true"></td>
-  </tr>
-	<tr>
-		<td colspan = "2"><img src="https://github-readme-activity-graph.vercel.app/graph?username=saivishwak&bg_color=2e3440&hide_border=true&point=false&line=88c0d0&radius=8&area=true&area_color=88c0d0&title_color=ffffff&color=ffffff"></td>
-	</tr> -->
-	<!-- <tr>
-		<td><img src="https://github-readme-activity-graph.vercel.app/graph?username=s0um0r0y&theme=tokyo-night&bg_color=00000000&hide_border=true&text_color=C4DBE0&title_color=34E6F2&icon_color=34E6F2)"></td>
-	</tr>
-<!-- </table>
-</p> --> -->
 
 ### Connect With Me
 
