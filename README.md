@@ -1,52 +1,56 @@
-
-![Beige Feminine Personal LinkedIn Banner](https://github.com/user-attachments/assets/8621d77b-ad15-4adb-bb9b-b99b0ca45992)
-
--  I’m currently working on **computer vision algorithms for manipulation of robots**
-
--  I’m currently learning **ways to make robots see the world easily**
-
--  I’m looking to collaborate on **open source research AI/ML and robotics projects**
-
-<!-- <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<div align="center"> -->
-
-### Languages & Platforms
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=c%2B%2B)
-
-### AI & Tooling
-![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch)
-![Transformers](https://img.shields.io/badge/-Transformers-05122A?style=flat&logo=huggingface)
-![ONNX](https://img.shields.io/badge/-ONNX-05122A?style=flat&logo=onnx)
-
-### Systems & Infra
-![Linux](https://img.shields.io/badge/-Linux-05122A?style=flat&logo=linux)
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)
-![ROS](https://img.shields.io/badge/-ROS-05122A?style=flat&logo=ROS)
-
-### Highlights & Projects
-- [MSALT](https://github.com/LiDAR-Motion-Segmentation/MSALT) - Multi Sensor Annotation Labelling Tool for annotating images and 3D pointclouds side by side with automation for improved efficiency and accuracy using AI automations.
-- [Baselines-Track](https://github.com/LiDAR-Motion-Segmentation/baseline-scripts) - 3D pointcloud automatic annotation pipeline like a dataengine for tracking moving and static people in a dynamic scene.
-- Published my first research paper on assistive robotics at IEEE INDICON 24 conference [(link)](https://ieeexplore.ieee.org/abstract/document/10958301/).
-
-### Connect With Me
-
-<p align="center">
-  <a href="http://www.linkedin.com/in/Soumo-Roy">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="32"/>
-  </a>
-  <a href="mailto:soumoroy09@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="32"/>
-  </a>
-  <a href="https://github.com/s0um0r0y">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="32"/>
-  </a>
-  <!-- <a href="https://leetcode.com/s0um0r0y/">
-    <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=d16c06" height="32"/>
-  </a> -->
-  <a href="https://s0um0r0y.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" height="32"/>
-  </a>
+![Soumo Roy: robotics and computer vision](https://github.com/user-attachments/assets/8621d77b-ad15-4adb-bb9b-b99b0ca45992)
+ 
+## Hi, I'm Soumo 👋
+ 
+I build perception for robots: detecting, segmenting and tracking things in camera images and LiDAR point clouds, then getting those models to run in real time on the robot itself.
+ 
+I'm a **Research Assistant at the Robotics Research Center, IIIT Hyderabad**, working with Dr. Madhava Krishna.
+ 
+- 🔭 **Now:** Computer vision models for part and material segmentation of objects on images.
+- 🌱 **Exploring:** making vision models fast and light enough to run on edge hardware (ONNX, TensorRT, Jetson)
+- 🤝 **Open to:** collaborating on open-source robotics and AI/ML research, so feel free to reach out
+ 
+## 🛠️ Featured projects
+ 
+### [MSALT](https://github.com/LiDAR-Motion-Segmentation/MSALT): Multi-Sensor Annotation & Labelling Tool
+An open-source tool for labelling camera images and LiDAR point clouds side by side. It projects 3D points onto 2D frames (and back), segments objects in one click with SAM 2, and carries labels forward through a sequence so whole recordings can be annotated up to 10× faster.
+ 
+`Python` · `SAM 2` · `YOLO` · `LiDAR–camera fusion` · `Docker`
+ 
+### [baseline-scripts](https://github.com/LiDAR-Motion-Segmentation/baseline-scripts): 3D auto-annotation pipeline for moving people
+A data engine that turns raw ROS bags from a wheelchair into labelled point-cloud datasets (SemanticKITTI format) for motion segmentation. It tracks people across five Intel RealSense cameras, lifts 2D masks into 3D, fits oriented 3D boxes, and runs in real time on an NVIDIA Jetson Orin NX.
+ 
+`ROS 1/2` · `YOLOv8` · `SAM 2` · `ByteTrack / BoT-SORT` · `ONNX + TensorRT`
+ 
+## 📄 Publications
+ 
+**Adaptive Robotic Manipulator Simulation for Enhanced Feeding and Drinking Assistance**  
+**Soumo Roy**, Joel Viju, Budhaditya Bhattacharyya · *IEEE INDICON 2024* · [Paper](https://ieeexplore.ieee.org/abstract/document/10958301/)
+ 
+## 🧰 Tech stack
+ 
+**Languages**  
+![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/-C%2B%2B-05122A?style=flat&logo=cplusplus&logoColor=white)
+ 
+**Vision & ML**  
+![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/-OpenCV-05122A?style=flat&logo=opencv&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/-Hugging_Face-05122A?style=flat&logo=huggingface&logoColor=white)
+![ONNX](https://img.shields.io/badge/-ONNX-05122A?style=flat&logo=onnx&logoColor=white)
+![TensorRT](https://img.shields.io/badge/-TensorRT-05122A?style=flat&logo=nvidia&logoColor=white)
+ 
+**Robotics & Systems**  
+![ROS](https://img.shields.io/badge/-ROS_%2F_ROS_2-05122A?style=flat&logo=ros&logoColor=white)
+![NVIDIA Jetson](https://img.shields.io/badge/-Jetson-05122A?style=flat&logo=nvidia&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-05122A?style=flat&logo=linux&logoColor=white)
+ 
+## 📫 Connect
+ 
+<p align="left">
+  <a href="https://www.linkedin.com/in/soumo-roy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" height="28"/></a>
+  <a href="mailto:soumoroy09@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="28"/></a>
+  <a href="https://s0um0r0y.github.io/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" height="28"/></a>
 </p>
+ 
