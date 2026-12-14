@@ -6,7 +6,7 @@ I build perception for robots: detecting, segmenting and tracking things in came
  
 I'm a **Research Assistant at the Robotics Research Center, IIIT Hyderabad**, working with Dr. Madhava Krishna.
  
-- 🔭 **Now:** Computer vision models for part and material segmentation of objects on images.
+- 🔭 **Now:** LiDAR + multi-camera perception and automatic 3D annotation for an assistive smart-wheelchair platform
 - 🌱 **Exploring:** making vision models fast and light enough to run on edge hardware (ONNX, TensorRT, Jetson)
 - 🤝 **Open to:** collaborating on open-source robotics and AI/ML research, so feel free to reach out
  
@@ -21,6 +21,15 @@ An open-source tool for labelling camera images and LiDAR point clouds side by s
 A data engine that turns raw ROS bags from a wheelchair into labelled point-cloud datasets (SemanticKITTI format) for motion segmentation. It tracks people across five Intel RealSense cameras, lifts 2D masks into 3D, fits oriented 3D boxes, and runs in real time on an NVIDIA Jetson Orin NX.
  
 `ROS 1/2` · `YOLOv8` · `SAM 2` · `ByteTrack / BoT-SORT` · `ONNX + TensorRT`
+ 
+### [MetricVision](https://github.com/MR-project-1/MetricVision): stereo visual odometry for the wheelchair
+Stereo VO for the wheelchair's two RealSense cameras, running live as a ROS 2 package and offline on recorded bags, KITTI and EuRoC. It compares a classical front end (FAST/ORB + KLT) with learned ones (SuperPoint / ALIKED + LightGlue, MASt3R) on a shared rigid-rig bundle-adjustment back end, with loop closure in GTSAM. [Project page →](https://mr-project-1.github.io/MetricVision/)
+ 
+`ROS 2` · `Stereo VO` · `SuperPoint + LightGlue` · `GTSAM` · `OpenCV`
+ 
+## 🌍 Open source
+ 
+- **[Gazebo](https://github.com/gazebosim):** one of the top 20 contributors (19th) to the [Gazebo Jetty Tutorial & Test Party](https://discourse.openrobotics.org/t/gazebo-jetty-released/50349)
  
 ## 📄 Publications
  
