@@ -6,7 +6,7 @@ I build perception for robots: detecting, segmenting and tracking things in came
  
 I'm a **Research Assistant at the Robotics Research Center, IIIT Hyderabad**, working with Dr. Madhava Krishna.
  
-- 🔭 **Now:** LiDAR + multi-camera perception and automatic 3D annotation for an assistive smart-wheelchair platform
+- 🔭 **Now:** Part and material segmentation of objects in a cluttered scene
 - 🌱 **Exploring:** making vision models fast and light enough to run on edge hardware (ONNX, TensorRT, Jetson)
 - 🤝 **Open to:** collaborating on open-source robotics and AI/ML research, so feel free to reach out
  
