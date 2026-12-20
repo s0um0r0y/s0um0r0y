@@ -2,7 +2,7 @@
  
 ## Hi, I'm Soumo 👋
  
-I build perception for robots: detecting, segmenting and tracking things in camera images and LiDAR point clouds, then getting those models to run in real time on the robot itself.
+I build perception for robots so that robots can see the world.
  
 I'm a **Research Assistant at the Robotics Research Center, IIIT Hyderabad**, working with Dr. Madhava Krishna.
  
